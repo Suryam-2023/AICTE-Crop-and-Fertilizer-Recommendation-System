@@ -67,8 +67,6 @@ The system also provides **guidance on how to grow the selected crop effectively
 ├── utils.py          # Helper functions
 ├── model.pkl         # Trained model file
 ├── requirements.txt  # Dependencies
-└── .streamlit/
-    └── config.toml   # Theme configuration
 ```
 
 ---
